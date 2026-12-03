@@ -34,7 +34,7 @@ Solvent accessibility (buried): GFAP 63.89%, S100B 66.30%, UCHL-1 57.40%.
 ## 3D modeling
 
 - AlphaFold and I-TASSER ranked best by RMSD, TM-score and C-score.
-- AlphaFold TM-scores > 0.99 for all three proteins (near-native).
+- AlphaFold models scored TM-score > 0.99 in model-quality assessment (TM-align agreement among top-ranked predicted models; no experimental reference structure was used, so this is model–model agreement, not validation against a native structure).
 - GFAP: AlphaFold QMEAN Z-score 0.89; I-TASSER C-score −3.23 (full length).
 - S100B: AlphaFold QMEAN 0.79 ± 0.09; I-TASSER C-score 0.06.
 - UCHL-1: AlphaFold RMSD 3.36 Å after refinement; I-TASSER C-score 1.51 (Domain 1).
