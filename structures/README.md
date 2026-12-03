@@ -8,7 +8,7 @@ model–model agreement, not validation against a native structure.
 
 Reference AlphaFold DB entries for the three proteins:
 - GFAP (UniProt P14136): https://alphafold.ebi.ac.uk/entry/P14136
-- S100B (UniProt P31949): https://alphafold.ebi.ac.uk/entry/P31949
+- S100B (UniProt P04271): https://alphafold.ebi.ac.uk/entry/P04271
 - UCHL-1 (UniProt P09936): https://alphafold.ebi.ac.uk/entry/P09936
 
 Model evaluation tables: ../data/evaluation.csv
