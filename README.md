@@ -1,5 +1,7 @@
 # TBI Biomarkers — Structural Bioinformatics
 
+[![CI](https://github.com/ECHOPI207/tbi-biomarker-structural-bioinformatics/actions/workflows/ci.yml/badge.svg)](https://github.com/ECHOPI207/tbi-biomarker-structural-bioinformatics/actions/workflows/ci.yml)
+
 Analysis data behind the peer-reviewed study of the three clinically used traumatic brain
 injury (TBI) biomarkers **GFAP**, **S100B** and **UCHL-1**: conserved regions, phylogenetics,
 domains, secondary structure, 3D modeling with quantitative evaluation, motifs and
