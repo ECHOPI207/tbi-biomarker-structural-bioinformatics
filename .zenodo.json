@@ -1,0 +1,27 @@
+{
+  "title": "TBI Biomarkers \u2014 Structural Bioinformatics (paper data and analysis)",
+  "description": "Analysis data behind Mohamed MM, El-Absawy EA, Ahmed HM, Hasan ME. Integration of proteomics and bioinformatics in traumatic brain injury biomarker discovery. BioTechnologia 2025;106(2):123-150. RefSeq sequences, conserved regions, secondary structure, motifs and model evaluation for GFAP, S100B and UCHL-1.",
+  "creators": [
+    {
+      "name": "Mohamed, Mohamed Mostafa",
+      "orcid": "0009-0001-5108-7527"
+    }
+  ],
+  "license": "MIT",
+  "upload_type": "dataset",
+  "keywords": [
+    "traumatic brain injury",
+    "GFAP",
+    "S100B",
+    "UCHL-1",
+    "bioinformatics",
+    "proteomics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5114/bta/202470",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ]
+}
