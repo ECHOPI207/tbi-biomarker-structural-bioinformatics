@@ -33,8 +33,8 @@ Solvent accessibility (buried): GFAP 63.89%, S100B 66.30%, UCHL-1 57.40%.
 
 ## 3D modeling
 
-- AlphaFold and I-TASSER ranked best by RMSD, TM-score and C-score.
-- AlphaFold models scored TM-score > 0.99 in model-quality assessment (TM-align agreement among top-ranked predicted models; no experimental reference structure was used, so this is model–model agreement, not validation against a native structure).
+- TM-scores in `data/evaluation.csv` span 0.10 to 0.62 over all 100 server/refinement combinations. AlphaFold: GFAP 0.219–0.240, S100B 0.413–0.419, UCH-L1 0.181–0.183. The highest score in each block belongs to another server (GFAP: Phyre2 0.619; S100B: ORION 0.595; UCH-L1: GalaxyWEB 0.187), so AlphaFold did not rank best on TM-score here.
+- An earlier version of this file said AlphaFold scored TM-score > 0.99. No value in `data/evaluation.csv` is above 0.619, and the published Table 7 reports different TM-scores again; the discrepancy is unresolved. These are TM-align agreements between predicted models with no experimental reference structure, so they do not measure accuracy against a native fold either way.
 - GFAP: AlphaFold QMEAN Z-score 0.89; I-TASSER C-score −3.23 (full length).
 - S100B: AlphaFold QMEAN 0.79 ± 0.09; I-TASSER C-score 0.06.
 - UCHL-1: AlphaFold RMSD 3.36 Å after refinement; I-TASSER C-score 1.51 (Domain 1).

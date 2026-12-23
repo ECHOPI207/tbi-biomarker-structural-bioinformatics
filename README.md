@@ -44,10 +44,34 @@ author; this repository carries the curated analysis tables behind the published
 ## Key findings
 
 - GFAP and S100B are helix-dominant (65% and 67% α-helix); UCHL-1 is balanced (41% helix, 18% β-strand, 41% coil).
-- AlphaFold and I-TASSER ranked best for full-length models; AlphaFold TM-scores exceeded 0.99.
+- 3D model evaluation: the TM-scores in `data/evaluation.csv` run from 0.10 to 0.62 across all
+  100 server/refinement combinations. AlphaFold scores 0.219–0.240 for GFAP, 0.413–0.419 for
+  S100B and 0.181–0.183 for UCH-L1, and is not the highest-scoring server in any of the three
+  blocks (GFAP: Phyre2 0.619; S100B: ORION 0.595; UCH-L1: GalaxyWEB 0.187). See the note on
+  TM-scores below.
 - GFAP's Filament and DUF1664 motifs support roles in axonal transport and synaptic plasticity;
   S100B's S100/ICaBP calcium-binding domain links it to post-TBI neuroinflammation;
   UCHL-1's Peptidase_C12 motif clarifies its dual protective/pathogenic impact.
+
+## Note on the TM-scores
+
+Earlier versions of this README and of `results_summary.md` stated that AlphaFold ranked best
+and that its TM-scores exceeded 0.99. Both statements are contradicted by `data/evaluation.csv`
+in this repository, whose highest TM-score of any server, protein or refinement step is 0.619.
+The published paper's Table 7 reports different TM-scores again. That discrepancy between the
+table and this data file is not resolved here, and no number in it should be quoted as a
+validation score until it is: the values in this repository are agreement between predicted
+models, with no experimental reference structure, so they do not measure accuracy against a
+native fold in any case.
+
+## This repository and the reanalysis
+
+This repository holds the thesis-era analysis data behind the published paper, as it was
+produced. The later, code-first recomputation lives in
+[tbi-biomarker-structural-reanalysis](https://github.com/ECHOPI207/tbi-biomarker-structural-reanalysis),
+which was done after the MSc finished and recalculates the numbers from the sequences and
+structures rather than transcribing server output. Where the two disagree, the reanalysis
+shows its working.
 
 ## Citation
 
